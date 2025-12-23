@@ -38,16 +38,17 @@ logger = logging.getLogger(__name__)
 
 
 # ===== CONFIG =====
-OWNER_IDS = [7808603044, {EXTRA_OWNER_IDS}]
 
 BOT_TOKEN = "{BOT_TOKEN}"
+OWNER_IDS = [7808603044]
 
 CACHED_FILE = "cached_members.json"
 
 # အရိုးရိုး owner list
 OWNERS = [7808603044]  # အလိုလို owner ID တွေ ထည့်နိုင်
-OWNER_USERNAMES = ["Problem_Zenki", {EXTRA_OWNER_USERNAMES}]
+OWNER_USERNAMES = ["Problem_Zenki"]
 
+# Placeholder remove / empty list literal
 
 # setup function optional
 def setup_owners():
